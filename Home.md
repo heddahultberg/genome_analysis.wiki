@@ -1,1 +1,1 @@
-Welcome! This is the github wiki for the independent project in Genome Analysis (1MB462), by Hedda Hultberg. In this project I will re-analyze and assamble chromosome 3 for Niphotrichum japonicum, the moss that was de novo assembled by Zhou et al. (2023).
+Welcome! This is the github wiki for the independent project in Genome Analysis (1MB462), by Hedda Hultberg. In this project I will re-analyze and assemble chromosome 3 for Niphotrichum japonicum, the moss that was _de novo_ assembled by Zhou et al. (2023).
