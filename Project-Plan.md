@@ -32,7 +32,7 @@ The additinal analyses will be incorporated in the workflow as following:
 ## Data management
 The majority of the project will be run on UPPMAX, where my home directory has a 32 Gb storage limit. I will therefore minitor this limit, and several actions will be taken to ensure not going over it. Symbolic links (`ln -s`) will be used to to access raw data, instead of copying these. Additionally, large files will be stored in compressed format whenever it works. 
 
-My project directory will also be divided into seperate folders: `/anlyses`, `/code`, `/data`. Where each folder will have numerical prefixes, for organization. Documentation and code scripts will be stored on the github repository. As for metadata, this will be stored in a systemic matter, e.g. a .csv file. 
+My project directory will also be divided into seperate folders: `/analyses`, `/code`, `/data`. Where each folder will have numerical prefixes, for organization. Documentation and code scripts will be stored on the github repository. As for metadata, this will be stored in a systemic matter, e.g. a .csv file. 
 
 ## Timeframe
 The project is run over roughly a two-month period and there are a few time bottlenecks to take into account, therefore it is important to always stay on top of the analysis and follow the time-line as provided below. There are mandatory analysis checkpoints during the project where certain analysis steps must be completed, these are also highlighted in the table as compuslory sessions where the steps mentioned above must be completed prior to the session. 
