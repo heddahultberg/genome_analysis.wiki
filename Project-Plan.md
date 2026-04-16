@@ -26,7 +26,7 @@ _**Table 1.**_ Overview of Project Pipeline
 ### Additional analyses workflow
 The additinal analyses will be incorporated in the workflow as following: 
 * Gene enrichment analysis: I will extract GO terms from the functional annotation and thereafter define gene sets (i.e. unique genes and/or DEGs). After this I will use an R enrichment tool, such as rrvgo, identify enriched GO categories and then relate them back to heat-stress biology.
-* Assembly evaluation with Merqury: I will generate a k-mer database from Illumina short reads, run Merqury on the polished assembly, and then finally evaluate the genome quality using k-mer-based completeness and QV scores. This will be used to compare with the results from BUSCO and QUAST.  
+* Assembly evaluation with Merqury: I will generate a k-mer database from Illumina short reads, run Merqury on the polished assembly, and then finally evaluate the genome quality using k-mer-based completeness and QV scores. This will be used in addition to the results from BUSCO and QUAST.  
 
 
 ## Data management
