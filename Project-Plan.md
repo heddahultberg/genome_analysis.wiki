@@ -39,13 +39,13 @@ The project is run over roughly a two-month period and there are a few time bott
 
 
 _**Table 2.**_ Timeline of the Project
-|Date|Hours|Process|
-|--|--|--|
-|27/3|2|**Seminar (compulsory)**|
-|08/4|4|**GitHub workshop (compulsory)**|
-|10/4|4|Project Plan|
-|15/4|4|Genome assembly|
-|16/4|4|**Genome assembly (compulsory)**|
+|Date|Hours|Process|Done|
+|--|--|--|--|
+|27/3|2|**Seminar (compulsory)**|✅|
+|08/4|4|**GitHub workshop (compulsory)**|✅|
+|10/4|4|Project Plan|✅|
+|15/4|4|Genome assembly|Pre-processing ✅|
+|16/4|4|**Genome assembly (compulsory)**|Genome assembly running|
 |21/4|4|Genome polishing|
 |24/4|4|Genome masking|
 |28/4|4|**Annotation (compulsory)**|
