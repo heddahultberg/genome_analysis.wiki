@@ -18,7 +18,7 @@ _**Table 1.**_ Overview of Project Pipeline
 | ---- | ---- | ---- | ---- |
 |**Pre-processing**|Trimming of low-quality bases/adapters and quality check (before and after trim)|FastQC and Trimmomatic|~10 min and ~1 hr per file (1 core)|
 |**Genome assembly**|Genome assembly using Nanopore long reads|canu or Flye|~18 hr or ~48 hr|
-|**Polishing**|Correction of errors and assembly improvement using Illumina short reads|BWA & Pilon|~1 hr & ~24 hr|
+|**Polishing**|Correction of errors and assembly improvement using Illumina short reads|BWA, Pilon & RepeatMasker|~1 hr & ~24 hr|
 |**Quality assessment**|Evaluation and assessment of genome assembly and quality metrics|BUSCO and QUAST| < 15 min (1 core)|
 |**Annotation**|Prediction of gene structures and assignment of biologically functional roles|BRAKER2 and eggNOG-mapping|~24 hr for RNA-mapping, ~8 hr for braker2 (1 core) and ~18 hr (1 core)|
 |**Expression analysis**|Identify genes which change expression due to certain heat stress|STAR, featureCounts and DESeq2|30 min, ~12 h and few minutes for DESeq2|
