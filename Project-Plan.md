@@ -11,7 +11,7 @@ _Further analyses_ will include a gene enrichment analysis to find unique genes 
 * Does the k-mer-based quality and completeness of the polished _Niphotrichum japonicum_ differ from the metrics obtained from BUSCO and QUAST? If so; how?
 
 ## Workflow 
-This project will follow a complete genome-analysis pipeline, kicking of with pre-processing of raw sequencing reads and finishing of with differential expression analysis. The table below depicts the overview of the pipeline. First, raw Illumina short reads will be quality checked using FastQC, followed by trimming with Trimmomatic, where low-quality bases and adapters are removed. After the trimming, FastQC is once again used to ensure that the data is of high quality and ready for usage. The Nanopore long reads will then be assembled into a draft genome using either Flye or canu, after which the assembly will be polished using Illumina short reads and the software Pilon, this to correct base-level errors. Both BUSCO and QUAST will then be used to evaluate the assembly. Once the assembly is validated, structural and functional annotation will be predicted and assigned using BRAKER2 for gene prediction and eggNOG-mapper for functional annotation. The final step is the differential expression analysis, where RNA-seq reads will be mapped to the genome using STAR, quantified with featureCounts, and analyzed with DESeq2 to identify genes that are expressed differently under heat stress conditions. 
+This project will follow a complete genome-analysis pipeline, kicking of with pre-processing of raw sequencing reads and finishing of with differential expression analysis. The table below depicts the overview of the pipeline. First, raw Illumina short reads will be quality checked using FastQC, followed by trimming with Trimmomatic, where low-quality bases and adapters are removed. After the trimming, FastQC is once again used to ensure that the data is of high quality and ready for usage. The Nanopore long reads will then be assembled into a draft genome using either Flye or canu, after which the assembly will be polished using Illumina short reads and the software Pilon, this to correct base-level errors. Both BUSCO and QUAST will then be used to evaluate the assembly. Once the assembly is validated, structural and functional annotation will be predicted and assigned using BRAKER3 for gene prediction and eggNOG-mapper for functional annotation. The final step is the differential expression analysis, where RNA-seq reads will be mapped to the genome using STAR, quantified with featureCounts, and analyzed with DESeq2 to identify genes that are expressed differently under heat stress conditions. 
 
 _**Table 1.**_ Overview of Project Pipeline
 | Analysis step | Process | Software |Time for run|
@@ -20,8 +20,8 @@ _**Table 1.**_ Overview of Project Pipeline
 |**Genome assembly**|Genome assembly using Nanopore long reads|canu or Flye|~18 hr or ~48 hr|
 |**Polishing**|Correction of errors and assembly improvement using Illumina short reads|BWA, Pilon & RepeatMasker|~1 hr & ~24 hr|
 |**Quality assessment**|Evaluation and assessment of genome assembly and quality metrics|BUSCO and QUAST| < 15 min (1 core)|
-|**Annotation**|Prediction of gene structures and assignment of biologically functional roles|BRAKER2 and eggNOG-mapping|~24 hr for RNA-mapping, ~8 hr for braker2 (1 core) and ~18 hr (1 core)|
-|**Expression analysis**|Identify genes which change expression due to certain heat stress|STAR, featureCounts and DESeq2|30 min, ~12 h and few minutes for DESeq2|
+|**Annotation**|Prediction of gene structures and assignment of biologically functional roles|STAR, BRAKER3 and eggNOG-mapping|~24 hr for RNA-mapping, ~8 hr for BRAKER3 (1 core) and ~18 hr (1 core)|
+|**Expression analysis**|Identify genes which change expression due to certain heat stress|featureCounts and DESeq2| ~12 h and few minutes for DESeq2|
 
 ### Additional analyses workflow
 The additinal analyses will be incorporated in the workflow as following: 
@@ -44,9 +44,9 @@ _**Table 2.**_ Timeline of the Project
 |27/3|2|**Seminar (compulsory)**|✅|
 |08/4|4|**GitHub workshop (compulsory)**|✅|
 |10/4|4|Project Plan|✅|
-|15/4|4|Genome assembly|Pre-processing ✅|
-|16/4|4|**Genome assembly (compulsory)**|Genome assembly ✅|
-|21/4|4|Genome polishing|
+|15/4|4|Genome assembly|✅|
+|16/4|4|**Genome assembly (compulsory)**|✅|
+|21/4|4|Genome polishing|✅|
 |24/4|4|Genome masking|
 |28/4|4|**Annotation (compulsory)**|
 |5/5|4|Annotation|
