@@ -15,3 +15,5 @@ On this page I will document all the progress during the project.
 **17/4** - The initial genome assembly was completed (using Flye) and took less time than expected. I checked on the output and started analyzing the results. I kept working on my results page for the pre-processing and also wrote the script for polishing. I ran the script for alignment (using BWA) and started my job for polishing with Pilon.
 
 **19/4** - Polishing was completed on 17/4. Finished off my pre-processing page on wiki and made scripts for QUAST and BUSCO, ran both of them and made a script for RepeatMasker. Began writing down the results for the genome-asssembly on wiki
+
+**21/4** - Ran RepeatMasker and wrote script for STAR (RNA-mapping), submitted the batch-job as well. Hopefulle the allocated time will be enough otherwise I might need to fix it tomorrow. I started on the script for BRAKER3 and my plan is to run both annotations, i.e. structural (BRAKER3) and functional (eggNOG) before the end of the week. 
