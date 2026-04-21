@@ -47,7 +47,7 @@ _**Table 2.**_ Timeline of the Project
 |15/4|4|Genome assembly|✅|
 |16/4|4|**Genome assembly (compulsory)**|✅|
 |21/4|4|Genome polishing|✅|
-|24/4|4|Genome masking|
+|24/4|4|Genome masking|✅|
 |28/4|4|**Annotation (compulsory)**|
 |5/5|4|Annotation|
 |8/5|4|Buffer - maybe get a head start on RNA mapping|
