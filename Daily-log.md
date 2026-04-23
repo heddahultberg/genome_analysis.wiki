@@ -16,6 +16,8 @@ On this page I will document all the progress during the project.
 
 **19/4** - Polishing was completed on 17/4. Finished off my pre-processing page on wiki and made scripts for QUAST and BUSCO, ran both of them and made a script for RepeatMasker. Began writing down the results for the genome-asssembly on wiki
 
-**21/4** - Ran RepeatMasker and wrote script for STAR (RNA-mapping), submitted the batch-job as well. Hopefulle the allocated time will be enough otherwise I might need to fix it tomorrow. I started on the script for BRAKER3 and my plan is to run both annotations, i.e. structural (BRAKER3) and functional (eggNOG) before the end of the week. 
+**21/4** - Ran RepeatMasker and wrote script for STAR (RNA-mapping), submitted the batch-job as well. Hopefully the allocated time will be enough otherwise I might need to fix it tomorrow. I started on the script for BRAKER3 and my plan is to run both annotations, i.e. structural (BRAKER3) and functional (eggNOG) before the end of the week. 
 
-**22/4 **- Finished my wiki for genome assembly and evaluation. 
+**22/4** - Finished my wiki for genome assembly and evaluation.
+
+23/4 - Tried running my job for STAR once more, but it took a long time for just sample 1 (control 1), so therefore I chose to terminate and cancel that job. I also read on the BRAKER3 git, that hisat2 is more compatible compared to STAR (which was a bit discouraged to use). So I wrote two scripts for hisat2, one for indexing and one for mapping, submitted them both and they were both completed within roughly two hours. I got the right bam files and started writing the script for BRAKER3 but will continue tomorrow. I also added a section in my wiki for RepeatMasker. 
