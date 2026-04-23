@@ -11,16 +11,16 @@ _Further analyses_ will include a gene enrichment analysis to find unique genes 
 * Does the k-mer-based quality and completeness of the polished _Niphotrichum japonicum_ differ from the metrics obtained from BUSCO and QUAST? If so; how?
 
 ## Workflow 
-This project will follow a complete genome-analysis pipeline, kicking of with pre-processing of raw sequencing reads and finishing of with differential expression analysis. The table below depicts the overview of the pipeline. First, raw Illumina short reads will be quality checked using FastQC, followed by trimming with Trimmomatic, where low-quality bases and adapters are removed. After the trimming, FastQC is once again used to ensure that the data is of high quality and ready for usage. The Nanopore long reads will then be assembled into a draft genome using either Flye or canu, after which the assembly will be polished using Illumina short reads and the software Pilon, this to correct base-level errors. Both BUSCO and QUAST will then be used to evaluate the assembly. Once the assembly is validated, structural and functional annotation will be predicted and assigned using BRAKER3 for gene prediction and eggNOG-mapper for functional annotation. The final step is the differential expression analysis, where RNA-seq reads will be mapped to the genome using STAR, quantified with featureCounts, and analyzed with DESeq2 to identify genes that are expressed differently under heat stress conditions. 
+This project will follow a complete genome-analysis pipeline, kicking of with pre-processing of raw sequencing reads and finishing of with differential expression analysis. The table below depicts the overview of the pipeline. First, raw Illumina short reads will be quality checked using FastQC, followed by trimming with Trimmomatic, where low-quality bases and adapters are removed. After the trimming, FastQC is once again used to ensure that the data is of high quality and ready for usage. The Nanopore long reads will then be assembled into a draft genome using either Flye or canu, after which the assembly will be polished using Illumina short reads and the software Pilon, this to correct base-level errors. Both BUSCO and QUAST will then be used to evaluate the assembly. Once the assembly is validated, structural and functional annotation will be predicted and assigned using BRAKER3 for gene prediction and eggNOG-mapper for functional annotation. Before that the RNA-seq reads will be mapped to the polished genome using hisat2. The final step is the differential expression analysis, where the mapped RNA-seq reads to the genome is quantified with featureCounts, and analyzed with DESeq2 to identify genes that are expressed differently under heat stress conditions. 
 
 _**Table 1.**_ Overview of Project Pipeline
 | Analysis step | Process | Software |Time for run|
 | ---- | ---- | ---- | ---- |
 |**Pre-processing**|Trimming of low-quality bases/adapters and quality check (before and after trim)|FastQC and Trimmomatic|~10 min and ~1 hr per file (1 core)|
-|**Genome assembly**|Genome assembly using Nanopore long reads|canu or Flye|~18 hr or ~48 hr|
+|**Genome assembly**|Genome assembly using Nanopore long reads|Flye|~3 hr|
 |**Polishing**|Correction of errors and assembly improvement using Illumina short reads|BWA, Pilon & RepeatMasker|~1 hr & ~24 hr|
 |**Quality assessment**|Evaluation and assessment of genome assembly and quality metrics|BUSCO and QUAST| < 15 min (1 core)|
-|**Annotation**|Prediction of gene structures and assignment of biologically functional roles|STAR, BRAKER3 and eggNOG-mapping|~24 hr for RNA-mapping, ~8 hr for BRAKER3 (1 core) and ~18 hr (1 core)|
+|**Annotation**|Prediction of gene structures and assignment of biologically functional roles|hisat2, BRAKER3 and eggNOG-mapping|~24 hr for RNA-mapping, ~8 hr for BRAKER3 (2 core) and ~18 hr (2 core)|
 |**Expression analysis**|Identify genes which change expression due to certain heat stress|featureCounts and DESeq2| ~12 h and few minutes for DESeq2|
 
 ### Additional analyses workflow
@@ -51,7 +51,7 @@ _**Table 2.**_ Timeline of the Project
 |28/4|4|**Annotation (compulsory)**|
 |5/5|4|Annotation|
 |8/5|4|Buffer - maybe get a head start on RNA mapping|
-|11/5|4|**RNA mapping (compulsory)**|
+|11/5|4|**RNA mapping (compulsory)**|✅|
 |13/5|4|Read counting|
 |19/5|4|**DE analysis (compulsory)**|
 |22/5|4|Wiki - oversee that everything is in it|
