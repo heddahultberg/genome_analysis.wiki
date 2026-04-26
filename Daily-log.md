@@ -20,4 +20,10 @@ On this page I will document all the progress during the project.
 
 **22/4** - Finished my wiki for genome assembly and evaluation.
 
-23/4 - Tried running my job for STAR once more, but it took a long time for just sample 1 (control 1), so therefore I chose to terminate and cancel that job. I also read on the BRAKER3 git, that hisat2 is more compatible compared to STAR (which was a bit discouraged to use). So I wrote two scripts for hisat2, one for indexing and one for mapping, submitted them both and they were both completed within roughly two hours. I got the right bam files and started writing the script for BRAKER3 but will continue tomorrow. I also added a section in my wiki for RepeatMasker. 
+**23/4** - Tried running my job for STAR once more, but it took a long time for just sample 1 (control 1), so therefore I chose to terminate and cancel that job. I also read on the BRAKER3 git, that hisat2 is more compatible compared to STAR (which was a bit discouraged to use). So I wrote two scripts for hisat2, one for indexing and one for mapping, submitted them both and they were both completed within roughly two hours. I got the right bam files and started writing the script for BRAKER3 but will continue tomorrow. I also added a section in my wiki for RepeatMasker. 
+
+**24/4** - Finished and sumbitted my job for BRAKER3 and also started on my script for eggNOG-mapper. 
+
+**25/4** - THe job for BRAKER3 was finished and the brakes.aa output was used as one of the inputs for eggNOG-mapper. The job for the functional annotation was then submitted, but the job struggled a bit to take off due to some wrong flags. The biggest problem was when I tried using the flag choosing HMM, as suggested in the student manual, but this was not supported by eggNOG and in the end I used  `--data_dir /sw/data/eggNOG/5.0.0/rackham/`, mentioned in the github for eggNOG-mapper. I also added my results into the wiki, on RNA-mapping and structural annotation.
+
+**26/4** - eggNOG-mapper had completed the functional annotation and I started writing down the results on my wiki. I also started writing on my script for the differential expression analysis (i.e. scripts for read counting and then expression analysis). 
