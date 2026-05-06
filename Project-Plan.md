@@ -48,11 +48,11 @@ _**Table 2.**_ Timeline of the Project
 |16/4|4|**Genome assembly (compulsory)**|✅|
 |21/4|4|Genome polishing|✅|
 |24/4|4|Genome masking|✅|
-|28/4|4|**Annotation (compulsory)**|
-|5/5|4|Annotation|
-|8/5|4|Buffer - maybe get a head start on RNA mapping|
+|28/4|4|**Annotation (compulsory)**|✅|
+|5/5|4|Annotation|✅|
+|8/5|4|Buffer - maybe get a head start on RNA mapping|✅|
 |11/5|4|**RNA mapping (compulsory)**|✅|
-|13/5|4|Read counting|
+|13/5|4|Read counting|✅|
 |19/5|4|**DE analysis (compulsory)**|
 |22/5|4|Wiki - oversee that everything is in it|
 |26/5|7|Project presentation|
