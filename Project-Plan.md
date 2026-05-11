@@ -53,7 +53,7 @@ _**Table 2.**_ Timeline of the Project
 |8/5|4|Buffer - maybe get a head start on RNA mapping|✅|
 |11/5|4|**RNA mapping (compulsory)**|✅|
 |13/5|4|Read counting|✅|
-|19/5|4|**DE analysis (compulsory)**|
+|19/5|4|DE analysis|✅|
 |22/5|4|Wiki - oversee that everything is in it|
 |26/5|7|Project presentation|
 
