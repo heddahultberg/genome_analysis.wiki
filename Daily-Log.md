@@ -28,7 +28,7 @@ On this page I will document all the progress during the project.
 
 **26/4** - eggNOG-mapper had completed the functional annotation and I started writing down the results on my wiki. I also started writing on my script for the differential expression analysis (i.e. scripts for read counting and then expression analysis). 
 
-**8/5** - Submitted my FeatureCounts job earlier this week and analysed the results, plus added them in my wiki. Will clean up the wiki during the weekend and submit the job for DESeq2. My goal is to have every mandatory process done until monday (11/5) and then start with the further analyses. If I feel like I do not have enough time I will maybe remove one of the extra analyses. Right now I can't access UPPMAX, and there is no indication on when it will begin to work again 🥲.
+**8/5** - Submitted my FeatureCounts job earlier this week and analysed the results, plus added them in my wiki. Will clean up the wiki during the weekend and submit the job for DESeq2. My goal is to have every mandatory process done until monday (11/5) and then start with the further analyses. If I feel like I do not have enough time I will maybe remove one of the extra analyses. Right now I can't access UPPMAX, and there is no indication on when it will begin to work again.
 
 **10/5** - Uppmax began working again and I submitted my job for DESeq2, obtained the results and added more of my functional annotation (eggnog-results) to my wiki. 
 
