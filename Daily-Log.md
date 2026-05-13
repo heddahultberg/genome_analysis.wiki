@@ -33,3 +33,7 @@ On this page I will document all the progress during the project.
 **10/5** - Uppmax began working again and I submitted my job for DESeq2, obtained the results and added more of my functional annotation (eggnog-results) to my wiki. 
 
 **11/5** - Started writing down my results for the DE analysis and began making plots to show my results. 
+
+**12/5** - Continued with my results section.
+
+**13/5** _ Contiued with interpreting my results for the DE analysis and added a new wiki page for the higher grade questions. Some of the answers are already somewhat present on other pages but just to clarify I added the new page. 
