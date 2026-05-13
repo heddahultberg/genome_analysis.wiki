@@ -1,5 +1,7 @@
 On this page answers to the questions for higher grade will be presented. Some of the questions have somewhat already been answered on the other pages for the different steps in the project, so apologies in advance.
 
+
+## Questions for Grade 4
 ### Reads quality control
 1. How is the quality of your data?
 2. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?
@@ -42,3 +44,16 @@ On this page answers to the questions for higher grade will be presented. Some o
 25. How did you sort your differential expression results? Why?
 26. Do you need a normalization step? What would you normalize against? Does DESeq do it?
 27. What would you do to increase the statistical power of your expression analysis?
+
+## Questions for Grade 5 
+### Assembly Evaluation with Merqury
+1. What is a k-mer and why is it useful in assembling genomes?
+2. What does your k-mer distribution look like? Is it different from your expectations?
+3. Why does Merqury use raw reads and not the assembly as “ground truth”?
+4. Why is choosing k important?
+
+### Plotting Synteny with a Related Genome
+1. If two regions share many homologous genes but in different orders, are they syntenic? Why/why not?
+2. Why is gene order (and not just sequence similarity) important for identifying evolutionary relationships?
+3. What does it imply if two syntenic blocks are conserved between two distantly related organisms?
+4. In your synteny analysis with a related genome, what syntenic blocks did you find? What does it suggest?
