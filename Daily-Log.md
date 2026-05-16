@@ -36,4 +36,10 @@ On this page I will document all the progress during the project.
 
 **12/5** - Continued with my results section.
 
-**13/5** _ Contiued with interpreting my results for the DE analysis and added a new wiki page for the higher grade questions. Some of the answers are already somewhat present on other pages but just to clarify I added the new page. 
+**13/5** - Contiued with interpreting my results for the DE analysis and added a new wiki page for the higher grade questions. Some of the answers are already somewhat present on other pages but just to clarify I added the new page. 
+
+**14/5** - Wrote more about the results. 
+
+**15/5** - Started to revise my wiki and added more detailed explanations related back to the questions for grade 4, woven into the already existing text (as I saw I had already started to answer a lot of them).
+
+**16/5** - Continued on the same thing and will do the further analyses tomorrow. 
