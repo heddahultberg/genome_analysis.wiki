@@ -1,4 +1,4 @@
-On this page answers to the questions for higher grade will be presented. Some of the questions have somewhat already been answered on the other pages for the different steps in the project, so apologies in advance.
+On this page answers to the questions for higher grade will be presented. Some of the questions have somewhat already been answered on the other pages for the different steps in the project, so apologies in advance. Okay, might actually delete this page, I saw that I'd answered a lot of the questions earlier, so the answers will be found on the other pages.
 
 
 ## Questions for Grade 4
