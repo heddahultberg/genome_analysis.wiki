@@ -43,3 +43,8 @@ On this page I will document all the progress during the project.
 **15/5** - Started to revise my wiki and added more detailed explanations related back to the questions for grade 4, woven into the already existing text (as I saw I had already started to answer a lot of them).
 
 **16/5** - Continued on the same thing and will do the further analyses tomorrow. 
+
+**17/5** - Finished script for merqury and sent away. Started looking at the question connected to the analyses step and started writing about them on the wiki page. Plan to maybe do the synteny analysis instead of GO enrichment.
+
+**18/5** - Looked at the results from merqury, not completely sure if it was a succesful run or not, so will ask TA tomorrow just to be sure. Read through the entire wiki and what I have written down so far. Will clean up the wiki before wednesday and finish my power-point for the presentation. 
+
