@@ -109,6 +109,7 @@ The overall alignment rate ranged from 8.4% to 9.4%, for all biological replicat
 
 20. What do you interpret from your read coverage differences across the genome?
 
+If I had assembled the entire genome this would probably be more easy to answer, because then we could see how the RNA-seq mapped only to the genes that are expressed during heat-treatment. Now the read coverage is skewed largely due to me assembling only chromosome 3. 
 
 21. Do you see big differences between replicates?
 
