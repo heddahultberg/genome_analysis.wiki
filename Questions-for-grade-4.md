@@ -109,6 +109,7 @@ Differences bewteen my expression results and those found in the published artic
 24. How do the different samples and replicates cluster together?
 <img width="350" height="550" alt="heatmap" src="https://github.com/user-attachments/assets/62ec96eb-cb05-4d9a-802f-2fc30bc32e18" />
 <img width="350" height="550" alt="heatmap" src="https://github.com/user-attachments/assets/8f410a1f-a8d5-4b36-9823-d09d0b9c4f77" />
+
 The heatmap in show clear separation between control and heat-treated samples, following the same pattern as the PCA plot. Biological replicates can also be seen clustered tightly together within each condition.
 
 25. How did you sort your differential expression results? Why?
