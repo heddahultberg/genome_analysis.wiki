@@ -52,7 +52,7 @@ Trying different assemblers would not produce identical results on the same data
 
 11. What are the k-mers? What are the problems and benefits of choosing a small or a large k-mer?'
 
-K-mers are specific substrings of length k within a longer sequence (e.g., DNA or RNA). Small k-mers are usually more sensitive (con) but can merge repeats (pro), while larger k-mers resolve repeats better (pro) but require cleaner reads as well as higher coverage (con).
+K-mers are specific sub-sequences with length k, that originate from e.g., DNA or RNA. Small k-mers are usually more sensitive but can cause unnecessary noise in analysis due to usual random appearances. Larger k-mers resolve repeats better and are more unique, but require more computational resources as well as higher coverage.
 
 12. Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 
