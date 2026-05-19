@@ -54,7 +54,7 @@ _**Table 2.**_ Timeline of the Project
 |11/5|4|**RNA mapping (compulsory)**|✅|
 |13/5|4|Read counting|✅|
 |19/5|4|DE analysis|✅|
-|22/5|4|Wiki - oversee that everything is in it|
+|22/5|4|**Wiki - oversee that everything is in it (compulsory)**|
 |26/5|7|Project presentation|
 
 
