@@ -86,14 +86,36 @@ Functional descriptions provide a more interpretable and direct result of what t
 
 ### Mapping
 19. What percentage of your reads map back to your contigs? Why do you think that is?
+The overall alignment rate ranged from 8.4% to 9.4%, for all biological replicates. In this instance, the RNA-seq libraries used for mapping represent the transcriptome for the whole moss genome, while the reference assembly contains only chromosome 3. The "low" alignment rate, reads mapping back to contigs, can therefore be explained by the fact that most transcripts must originite from other chromosomes, and thus only a small fraction of reads align to chromosome 3.
+
 20. What do you interpret from your read coverage differences across the genome?
+
+
 21. Do you see big differences between replicates?
-Read counting
+No, they were roughly the same. All the replicate alignment rates ranged from 8.4% to 9.4%. 
+
+### Read counting
 22. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?
+
+<img width="750" height="450" alt="featurecounts" src="https://github.com/user-attachments/assets/bcacd952-65a2-4a25-9122-48ce4deb7792" />
+
+(Taken from wiki page about read counting)
+The first histogram (total read counts per gene, for all genes) show a very skewed distribution, with a large number of genes with zero counts. This means that most annotated genes are not being expressed under the sampled conditions. In the second histogram zero-count genes were removed and the distribution of expressed genes instantly become more smooth. We can see that many genes have low to moderate counts, with quite many genes found with an increasing count and then how there is a more rapid decline, and only a small number have very high counts. As can be seen, most genes are not expressed, as we have a big spike at the zero count mark. For the genes that are expressed, counts over 10 are usually set as the minimal counts threshold for distinguishable expression, as genes with fewer than 10 reads generally are considered weakly expressed with the risk of not providing reliable statistical signals. Genes above the set threshold (total counts > 10) are viewed as more reliable and used for downstream analysis. 
 
 ### Expression analyses
 23. If your expression results differ from those in the published article, why could it be?
+Differences bewteen my expression results and those found in the published article, by Zhou et al., could be due to several reasons. First and foremost, the analysis made by Zhou et al. covered the entire genome, meanwhile my analysis only included chromosome 3. Even though I found differentially expressed genes, resulted by heat-treatment, the amount of genes overall are reduced in comparison. Other important expression patterns related to heat-resistence may very well be found on other chromosomes for N. japonicum, and therefore not covered during my analysis. In addition, the conditions of heat-treatment were the same but the article had samples from multiple time points instead of only one, enabling the authors to see dynamic changes found in the gene expressions
+
 24. How do the different samples and replicates cluster together?
+<img width="350" height="550" alt="heatmap" src="https://github.com/user-attachments/assets/62ec96eb-cb05-4d9a-802f-2fc30bc32e18" />
+<img width="350" height="550" alt="heatmap" src="https://github.com/user-attachments/assets/8f410a1f-a8d5-4b36-9823-d09d0b9c4f77" />
+The heatmap in show clear separation between control and heat-treated samples, following the same pattern as the PCA plot. Biological replicates can also be seen clustered tightly together within each condition.
+
 25. How did you sort your differential expression results? Why?
+I sorted my DE analysis results based primarily on adjusted p-values as these reduce the amounts of false positives, elements of error exisitng in the p-value. 
+
 26. Do you need a normalization step? What would you normalize against? Does DESeq do it?
+DESeq2 performs a normalization step automatically, using a median-of-ratios method, which normalize each gene's counts againts a pseudo-reference sample which the software obtaines from the geometric mean across all samples. This step is needed to account for differences in sequencing depth and library composition between samples. 
+
 27. What would you do to increase the statistical power of your expression analysis?
+In order to improve statistical power I would perhaps add more biological replicates, add samples from other time points, and obviously the big one; expand the analysis beyond one single chromosome, preferably the entire genome.
