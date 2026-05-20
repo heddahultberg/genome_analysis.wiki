@@ -169,7 +169,7 @@ Because the Illumina raw reads are of higher accuracy and contain lower base-lev
 
 4. Why is choosing k important?
 
-Choosing 
+Choosing k-mer is critical for Mercury. The k-mers must be unique enough to the represent the assembly yet short enought to also to be well supported by the Illumina reads. Too small k-mers makes them less unique and too large k-mers will not be supported enough (appear many times in the Illumina reads). Both of the cases will affect QV scores, completeness and spectra plots. It's therefore important to find just the right k-mer that is suitable for the assembly as well as Illumina reads. 
 
 
 ### Plotting Synteny with a Related Genome
