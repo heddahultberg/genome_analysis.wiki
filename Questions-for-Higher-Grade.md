@@ -172,8 +172,7 @@ Because the Illumina raw reads are of higher accuracy and contain lower base-lev
 Choosing k-mer is critical for Mercury. The k-mers must be unique enough to the represent the assembly yet short enought to also to be well supported by the Illumina reads. Too small k-mers makes them less unique and too large k-mers will not be supported enough (appear many times in the Illumina reads). Both of the cases will affect QV scores, completeness and spectra plots. It's therefore important to find just the right k-mer that is suitable for the assembly as well as Illumina reads. 
 
 
-### Plotting Synteny with a Related Genome
-1. If two regions share many homologous genes but in different orders, are they syntenic? Why/why not?
-2. Why is gene order (and not just sequence similarity) important for identifying evolutionary relationships?
-3. What does it imply if two syntenic blocks are conserved between two distantly related organisms?
-4. In your synteny analysis with a related genome, what syntenic blocks did you find? What does it suggest?
+### Gene enrichment analysis for unique and/or DEGs
+1. Choose one significantly enriched GO term and identify the genes from your dataset that contributed to its enrichment. If you want, you could try to visualise it with treemapPlot()
+2.  Find one GO term with many annotated genes that wasn’t significantly enriched. Explain why.
+3. Which GO term had the lowest adjusted p-value? How does it compare to the non-adjusted p-value? How would you explain the change?
