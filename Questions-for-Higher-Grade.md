@@ -98,8 +98,8 @@ These results clearly differ from the results of the article assembly, as once a
 
 18. How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
 
-Add how many genes that were labeled hypothetical! Roughly around a 1000. 
-Functional descriptions provide a more interpretable and direct result of what the predicted genes function as. In this instance we obtained quite a low number of genes which was assigned functional descriptions (compared to the total transcripts that were annotated). This could be due to various underlying causes, such as our moss having species-specific genes which makes it impossible for eggNOG to assign functional description, if no characterized ortholog exists. Niphotrichum japonicum is a non-model organism and therefore lacks a fully curated genome database and probably also have a limited representation in orthology databases. eggNOG may find a distant ortholog but no functional annotation that follows it. To address this issue one could perhaps use additional annotation tools such as InterProScan, which would search for isolated functional motifs or domains
+In total 1714 predicted genes lacked functional annotation (did not get processed by eggNOG-mapper).  
+Functional descriptions provide a more interpretable and direct result of what the predicted genes function as. In this instance we obtained quite a low number of genes which was assigned functional descriptions (compared to the total transcripts that were annotated). This could be due to various underlying causes, such as our moss having species-specific genes which makes it impossible for eggNOG to assign functional description, if no characterized ortholog exists. _N. japonicum_ is a non-model organism and therefore lacks a fully curated genome database and probably also have a limited representation in orthology databases. eggNOG may find a distant ortholog but no functional annotation that follows it. To address this issue one could perhaps use additional annotation tools such as InterProScan, which would search for isolated functional motifs or domains. 
 
 
 ### Mapping
