@@ -48,3 +48,13 @@ On this page I will document all the progress during the project.
 
 **18/5** - Looked at the results from merqury, not completely sure if it was a succesful run or not, so will ask TA tomorrow just to be sure. Read through the entire wiki and what I have written down so far. Will clean up the wiki before wednesday and finish my power-point for the presentation. 
 
+**19/5** - Worked on wiki
+
+**20/5** - Worked on wiki and started on presentation. Also though of starting another further analysis but dropped this (again).
+
+**21/5** - Added more onto wiki and made good progress on summarizing my results. 
+
+**22/5* - Added the last bits onto the wiki, was persuaded by my TA to do GO enrichment as my second analysis but then had to let that go as well, feeling a bit overwhelmed and wanting to focus on presenting what I have actually found instead. The presentation started to come together. 
+
+
+
