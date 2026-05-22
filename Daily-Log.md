@@ -54,7 +54,7 @@ On this page I will document all the progress during the project.
 
 **21/5** - Added more onto wiki and made good progress on summarizing my results. 
 
-**22/5* - Added the last bits onto the wiki, was persuaded by my TA to do GO enrichment as my second analysis but then had to let that go as well, feeling a bit overwhelmed and wanting to focus on presenting what I have actually found instead. The presentation started to come together. 
+**22/5** - Added the last bits onto the wiki, was persuaded by my TA to do GO enrichment as my second analysis but then had to let that go as well, feeling a bit overwhelmed and wanting to focus on presenting what I have actually found instead. The presentation started to come together. 
 
 
 
