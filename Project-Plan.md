@@ -6,7 +6,8 @@ The aim of this project is to do a similar study as Zhou et al., i.e. construct 
 
 The _primary question_ to uncover during this project is: Which genes and what types of gene expressions result into _Niphotrichum japonicums_ high heat stress tolerance?
 
-_Further analysis_ will include additional assembly evaluation with Merqury. The question related to this analysis is the following: 
+_Further analyses_ will include a gene enrichment analysis to find unique genes and/or differentially expressed genes (DEGs) in _Niphotrichum japonicum_, as well as additional assembly evaluation with Merqury. Questions related to these analyses are the following: 
+* Which biological processes are significantly enriched among the genes that are differentially expressed under heat stress in _Niphotrichum japonicum_?
 * Does the k-mer-based quality and completeness of the polished _Niphotrichum japonicum_ add onto the metrics obtained from BUSCO and QUAST? If so; how?
 
 ## Workflow 
@@ -22,8 +23,9 @@ _**Table 1.**_ Overview of Project Pipeline
 |**Annotation**|Prediction of gene structures and assignment of biologically functional roles|hisat2, BRAKER3 and eggNOG-mapping|~24 hr for RNA-mapping, ~8 hr for BRAKER3 (2 core) and ~18 hr (2 core)|
 |**Expression analysis**|Identify genes which change expression due to certain heat stress|featureCounts and DESeq2| ~12 h and few minutes for DESeq2|
 
-### Additional analysis workflow
-The additinal analysis will be incorporated in the workflow as following: 
+### Additional analyses workflow
+The additinal analyses will be incorporated in the workflow as following: 
+* Gene enrichment analysis: I will extract GO terms from the functional annotation and thereafter define gene sets (i.e. unique genes and/or DEGs). After this I will use an R enrichment tool, such as rrvgo, identify enriched GO categories and then relate them back to heat-stress biology.
 * Assembly evaluation with Merqury: I will generate a k-mer database from Illumina short reads, run Merqury on the polished assembly, and then finally evaluate the genome quality using k-mer-based completeness and QV scores. This will be used in addition to the results from BUSCO and QUAST.  
 
 
@@ -52,7 +54,7 @@ _**Table 2.**_ Timeline of the Project
 |11/5|4|**RNA mapping (compulsory)**|✅|
 |13/5|4|Read counting|✅|
 |19/5|4|DE analysis|✅|
-|22/5|4|**Wiki - oversee that everything is in it (compulsory)**|✅|
+|22/5|4|**Wiki - oversee that everything is in it (compulsory)**|
 |26/5|7|Project presentation|
 
 
